@@ -9,7 +9,7 @@
     <string name="apk_builder_out_of_size">源文件（压缩）超出1MB大小限制</string>
     <string name="apk_builder_service_expired">未购买服务或者服务已到期。在线加密功能需要另外购买。</string>
     <string name="apk_builder_upload_error">上传错误</string>
-    <string name="app_name">AutoJs五云i</string>
+    <string name="app_name">Auto.js Pro</string>
     <string name="button_allow_once">本次允许</string>
     <string name="button_always_allow">永久允许</string>
     <string name="button_reject">拒绝</string>

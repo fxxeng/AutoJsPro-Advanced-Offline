@@ -280,7 +280,7 @@
 
     invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    invoke-virtual {v0}, Landroid/accessibilityservice/AccessibilityService;->disableSelf()V
+    nop  # P0-PATCH: disableSelf() removed, keep Settings.Secure enabled for BIND_AUTO_CREATE rebind
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

@@ -114,6 +114,12 @@
 .method public onCreate()V
     .locals 5
 
+    const-string v0, "AutoJS-A11Y"
+
+    const-string v1, "onCreate"
+
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
     invoke-super {p0}, Lcom/stardust/view/accessibility/AccessibilityService;->onCreate()V
 
     invoke-static {}, Lokhttp3/internal/io/ۉ;->ޅ()Lokhttp3/internal/io/ۉ;
@@ -152,6 +158,12 @@
 .method public onDestroy()V
     .locals 5
 
+    const-string v0, "AutoJS-A11Y"
+
+    const-string v1, "onDestroy"
+
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
     invoke-super {p0}, Lcom/stardust/view/accessibility/AccessibilityService;->onDestroy()V
 
     invoke-static {}, Lokhttp3/internal/io/ۉ;->ޅ()Lokhttp3/internal/io/ۉ;
@@ -189,6 +201,12 @@
 
 .method public onServiceConnected()V
     .locals 6
+
+    const-string v0, "AutoJS-A11Y"
+
+    const-string v1, "onServiceConnected"
+
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     invoke-virtual {p0}, Landroid/accessibilityservice/AccessibilityService;->getServiceInfo()Landroid/accessibilityservice/AccessibilityServiceInfo;
 

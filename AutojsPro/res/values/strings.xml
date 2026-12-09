@@ -82,7 +82,7 @@
     <string name="apk_builder_out_of_size">Source files (compressed) exceeds 1MB size limit</string>
     <string name="apk_builder_service_expired">Unpurchased service or service has expired</string>
     <string name="apk_builder_upload_error">Upload error</string>
-    <string name="app_name">AutoJs五云i</string>
+    <string name="app_name">Auto.js Pro</string>
     <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
     <string name="attr_add">添加</string>
     <string name="attr_change">增改属性</string>
